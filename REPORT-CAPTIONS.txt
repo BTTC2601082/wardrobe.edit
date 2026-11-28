@@ -1,0 +1,10 @@
+Suggested screenshot captions for the project file
+
+Fig. 1: Home page of the Personal Wardrobe Organizer showing the main navigation and project introduction.
+Fig. 2: My Wardrobe page showing the clothing entry form, search field, category filter and wardrobe item cards.
+Fig. 3: Outfit Planner page showing the selection of wardrobe items and saved outfit combinations.
+Fig. 4: Wardrobe Collections page showing curated clothing collection themes and colour palettes.
+Fig. 5: Favourite Pieces page showing the user's selected favourite wardrobe items.
+Fig. 6: About page showing project overview, technologies used and student allocation details.
+
+Take actual screenshots after opening each page in a browser. The captions are provided as a guide; they are not screenshots.

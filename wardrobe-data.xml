@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wardrobe>
+  <student>
+    <name>Mayank Rai</name>
+    <enrollment>BTTC26O1082</enrollment>
+    <project>Personal Wardrobe Organizer</project>
+  </student>
+  <items>
+    <item id="1"><name>Ivory Linen Shirt</name><category>Tops</category><color>Ivory</color><season>All Season</season><symbol>👔</symbol></item>
+    <item id="2"><name>Classic Blue Denim</name><category>Bottoms</category><color>Blue</color><season>All Season</season><symbol>👖</symbol></item>
+    <item id="3"><name>Rose Midi Dress</name><category>Dresses</category><color>Rose</color><season>Summer</season><symbol>👗</symbol></item>
+    <item id="4"><name>White Sneakers</name><category>Shoes</category><color>White</color><season>All Season</season><symbol>👟</symbol></item>
+    <item id="5"><name>Olive Overshirt</name><category>Outerwear</category><color>Olive</color><season>Winter</season><symbol>🧥</symbol></item>
+    <item id="6"><name>Tan Shoulder Bag</name><category>Accessories</category><color>Tan</color><season>All Season</season><symbol>👜</symbol></item>
+  </items>
+</wardrobe>
